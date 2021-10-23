@@ -1,11 +1,11 @@
-Me? The beginner programmer of C# with technology WFA, ruby, python for security, c / c ++ and have some knowledge about IT Security and Penetration Tests. Working on certificates EITCA IT Security. I've got CISS - Certified Information Security Specialist. My hobbies except IT are basketball, gaming, The Witcher (books and games), Star Wars, Star Wars LCG and playing guitar.
+Me? The beginner programmer of C# with technology WFA, ruby, python for security, c / c ++ and have some knowledge about IT Security and Penetration Tests. Working on certificates EITCA IT Security. I've got CISS - Certified Information Security Specialist also got CRTP from Pentester Academy. My hobbies except IT are basketball, gaming, The Witcher (books and games), Star Wars, Star Wars LCG and playing guitar.
 
 ![](https://scontent.fpoz4-1.fna.fbcdn.net/v/t1.6435-9/156899812_4059334120785480_5214114539726072587_n.jpg?_nc_cat=110&ccb=1-5&_nc_sid=09cbfe&_nc_ohc=64DLH1g9MmsAX--0NZy&_nc_ht=scontent.fpoz4-1.fna&oh=b02fbe10377381bd4502fe058f4658e7&oe=61997057)
 
 CISS - Certified Information Security Specialist (got 19.03.2016) passed for 98 4/7 % from ISA(IT Security Academy)
 Check my profiles on LinkedIn or Goldenline.
 
-Certified Red Team Professional(link to verify) - https://pdf.credential.net/13k9c1ec.pdf
+Certified Red Team Professional(links to verify) - https://pdf.credential.net/13k9c1ec.pdf , https://www.credential.net/2bf50938-53a9-42d6-9e6c-e28e4a694cf3
 
  
 
