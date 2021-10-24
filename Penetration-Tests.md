@@ -1,4 +1,4 @@
-**# Path to OSCP: HtB: Bashed walkthrough without metasploit**
+# **Path to OSCP: HtB: Bashed walkthrough without metasploit**
 
 https://www.youtube.com/watch?v=u9HeZWa8rA8
 
