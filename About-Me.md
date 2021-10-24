@@ -18,4 +18,5 @@ Certified Red Team Professional(links to verify) - https://pdf.credential.net/13
 01.09.2019-01.12.2019 - IT Administrator/Security at BlackIce Networks
 
 07.01.2020 - 01.04.2021 - Cyber Security Analyst/Project Analyst at Aon
+
 01.04.2021 - Presently - Cyber Security Analyst
