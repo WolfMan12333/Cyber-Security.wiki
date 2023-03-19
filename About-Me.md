@@ -20,5 +20,7 @@ Certified Red Team Professional(links to verify) - https://pdf.credential.net/13
 07.01.2020 - 01.04.2021 - Cyber Security Analyst/Project Analyst at Aon
 
 01.04.2021 - 30.04.2022 - Cyber Security Analyst at Aon
+
 01.05.2022 - 31.08.2022 - Cyber Security Engineer at Lufthansa Systems
+
 01.09.2022 - Currently - Red Teaming Security Control Tester
